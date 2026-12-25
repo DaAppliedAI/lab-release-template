@@ -1,0 +1,9 @@
+.env
+.env.*
+*.key
+*.pem
+.DS_Store
+node_modules/
+snapshots/
+*-review.json
+lab-preview.html

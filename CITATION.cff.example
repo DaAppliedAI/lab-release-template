@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite the exact version you used."
+title: "REPLACE with the tool name"
+type: software
+authors:
+  - name: "REPLACE with approved creator credit"
+version: "REPLACE"
+repository-code: "https://github.com/OWNER/REPOSITORY"
